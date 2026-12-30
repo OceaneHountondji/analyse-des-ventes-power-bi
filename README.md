@@ -1,6 +1,6 @@
 # Analyse des ventes d’une entreprise de vélos (Power BI)
 
-![Tableau de bord](tableau_de_bord.png)
+![Tableau de bord](tableau_de_bord.PNG)
 
 ## Objectif
 Suivre les ventes et identifier les marques, les périodes et les profils de clients qui y contribuent le plus.
